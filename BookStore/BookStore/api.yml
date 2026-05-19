@@ -1,0 +1,133 @@
+﻿openapi: 3.0.3
+info:
+  title: Book Store Registration API
+  version: 1.0.0
+  description: API for registering users in Book Store
+
+servers:
+  - url: https://localhost:5001
+
+paths:
+  /api/register:
+    post:
+      summary: Register a new user
+      description: Creates a new user account.
+      operationId: registerUser
+      tags:
+        - Register
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UserRegister'
+            example:
+              firstName: Ivan
+              lastName: Ivanov
+              userName: IvanIvanov
+              password: password
+      responses:
+        '201':
+          description: User registered successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RegisterResponse'
+              example:
+                success: true
+                uid: 9c4f5f2e-8d5a-4b4f-9f0d-2c6d2f5c1a11
+                message: User registered successfully
+        '400':
+          description: Validation error. Required fields are missing or invalid.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                success: false
+                errorCode: VALIDATION_ERROR
+                message: Invalid request data
+        '409':
+          description: User name already exists.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                success: false
+                errorCode: USER_ALREADY_EXISTS
+                message: User name already exists
+        '500':
+          description: Internal server error.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                success: false
+                errorCode: INTERNAL_SERVER_ERROR
+                message: Internal server error
+
+components:
+  schemas:
+    UserRegister:
+      type: object
+      required:
+        - firstName
+        - lastName
+        - userName
+        - password
+      properties:
+        firstName:
+          type: string
+          minLength: 3
+          maxLength: 50
+          description: First name of the user
+        lastName:
+          type: string
+          minLength: 3
+          maxLength: 50
+          description: Last name of the user
+        userName:
+          type: string
+          minLength: 3
+          maxLength: 50
+          description: Unique user name
+        password:
+          type: string
+          minLength: 8
+          maxLength: 50
+          description: User password
+
+    RegisterResponse:
+      type: object
+      required:
+        - success
+        - uid
+        - message
+      properties:
+        success:
+          type: boolean
+          example: true
+        uid:
+          type: string
+          description: Unique user identifier
+        message:
+          type: string
+
+    ErrorResponse:
+      type: object
+      required:
+        - success
+        - errorCode
+        - message
+      properties:
+        success:
+          type: boolean
+          example: false
+        errorCode:
+          type: string
+          description: Application error code
+        message:
+          type: string
+          description: Human-readable error message

@@ -1,7 +1,48 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "F:\\TestTask\\BookStore\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|f:\\testtask\\bookstore\\bookstore\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|f:\\testtask\\bookstore\\bookstore\\api.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\api.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|f:\\testtask\\bookstore\\bookstore\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|f:\\testtask\\bookstore\\bookstore\\model\\userregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\model\\userregister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|f:\\testtask\\bookstore\\bookstore\\model\\registerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\model\\registerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|f:\\testtask\\bookstore\\bookstore\\model\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\model\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|f:\\testtask\\bookstore\\bookstore\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|f:\\testtask\\bookstore\\bookstore\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|f:\\testtask\\bookstore\\bookstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|f:\\testtask\\bookstore\\bookstore\\bookstore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8F6EA641-6B4A-4EF5-9F25-887045CAAA87}|BookStore\\BookStore.csproj|solutionrelative:bookstore\\bookstore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,8 +50,133 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 10,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "api.yml",
+              "DocumentMoniker": "F:\\TestTask\\BookStore\\BookStore\\api.yml",
+              "RelativeDocumentMoniker": "BookStore\\api.yml",
+              "ToolTip": "F:\\TestTask\\BookStore\\BookStore\\api.yml",
+              "RelativeToolTip": "BookStore\\api.yml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAABsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-05-19T09:00:58.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "F:\\TestTask\\BookStore\\BookStore\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "F:\\TestTask\\BookStore\\BookStore\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "BookStore\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T14:55:35.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterResponse.cs",
+              "DocumentMoniker": "F:\\TestTask\\BookStore\\BookStore\\Model\\RegisterResponse.cs",
+              "RelativeDocumentMoniker": "BookStore\\Model\\RegisterResponse.cs",
+              "ToolTip": "F:\\TestTask\\BookStore\\BookStore\\Model\\RegisterResponse.cs",
+              "RelativeToolTip": "BookStore\\Model\\RegisterResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:38:40.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorResponse.cs",
+              "DocumentMoniker": "F:\\TestTask\\BookStore\\BookStore\\Model\\ErrorResponse.cs",
+              "RelativeDocumentMoniker": "BookStore\\Model\\ErrorResponse.cs",
+              "ToolTip": "F:\\TestTask\\BookStore\\BookStore\\Model\\ErrorResponse.cs",
+              "RelativeToolTip": "BookStore\\Model\\ErrorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:38:29.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRegister.cs",
+              "DocumentMoniker": "F:\\TestTask\\BookStore\\BookStore\\Model\\UserRegister.cs",
+              "RelativeDocumentMoniker": "BookStore\\Model\\UserRegister.cs",
+              "ToolTip": "F:\\TestTask\\BookStore\\BookStore\\Model\\UserRegister.cs",
+              "RelativeToolTip": "BookStore\\Model\\UserRegister.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:18:52.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "F:\\TestTask\\BookStore\\BookStore\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "BookStore\\Controllers\\RegisterController.cs",
+              "ToolTip": "F:\\TestTask\\BookStore\\BookStore\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "BookStore\\Controllers\\RegisterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:59:37.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookStore.csproj",
+              "DocumentMoniker": "F:\\TestTask\\BookStore\\BookStore\\BookStore.csproj",
+              "RelativeDocumentMoniker": "BookStore\\BookStore.csproj",
+              "ToolTip": "F:\\TestTask\\BookStore\\BookStore\\BookStore.csproj",
+              "RelativeToolTip": "BookStore\\BookStore.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-18T13:59:07.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\TestTask\\BookStore\\BookStore\\Program.cs",
+              "RelativeDocumentMoniker": "BookStore\\Program.cs",
+              "ToolTip": "F:\\TestTask\\BookStore\\BookStore\\Program.cs",
+              "RelativeToolTip": "BookStore\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T11:21:15.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "F:\\TestTask\\BookStore\\BookStore\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "BookStore\\Pages\\Index.cshtml.cs",
+              "ToolTip": "F:\\TestTask\\BookStore\\BookStore\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "BookStore\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T11:15:21.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\TestTask\\BookStore\\BookStore\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "BookStore\\Pages\\Index.cshtml",
+              "ToolTip": "F:\\TestTask\\BookStore\\BookStore\\Pages\\Index.cshtml",
+              "RelativeToolTip": "BookStore\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T10:59:15.914Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"

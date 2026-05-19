@@ -5,6 +5,69 @@
 }
 
 <div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <h1 class="display-4">Register</h1>
+    <p>Register to Book Store</p>
+    <div>
+        <label for="firstName">First Name</label>
+        <input id="firstName" type="text" />
+    </div>
+    <br/>
+    <div>
+        <label for="lastName">Last Name</label>
+        <input id="lastName" type="text" />
+    </div>
+    <br/>
+    <div>
+        <label for="userName">User Name</label>
+        <input id="userName" type="text" />
+    </div>
+    <br />
+    <div>
+        <label for="password">Password</label>
+        <input id="password" type="password" />
+    </div>
+    <br />
+    <button type="button" onclick="registerUser()">Register</button>
+    <br />
+    <div id="result" style="margin-top:20px;"></div>
 </div>
+<script>
+    async function registerUser() 
+    {
+        const data = {
+            firstName: document.getElementById("firstName").value,
+            lastName: document.getElementById("lastName").value,
+            userName: document.getElementById("userName").value,
+            password: document.getElementById("password").value
+        };
+        const response = await fetch('/api/register', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(data)
+        });
+        const result = await response.json();
+        console.log(result);
+        const resultDiv = document.getElementById("result");
+        if (response.ok) 
+        {
+            resultDiv.style.color = "green";
+            resultDiv.innerHTML = result.message;
+        }   
+        else 
+        {
+            resultDiv.style.color = "red";
+            if (result.details && result.details.length > 0) 
+            {
+                resultDiv.innerHTML = result.details
+                    .map(x => `${x.field}: ${x.message}`)
+                    .join("<br>");
+            } 
+            else 
+            {
+                resultDiv.innerHTML = result.message;
+            }
+        }
+    }
+</script>
